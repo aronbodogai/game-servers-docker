@@ -1,0 +1,14 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Factorio generated content and local state
+factorio/data/saves/*.zip
+factorio/data/saves/.save_name.txt
+factorio/data/.remote.txt
+factorio/data/.autosync_minutes.txt
+factorio/data/mods/*.zip
+
+# Logs
+*.log

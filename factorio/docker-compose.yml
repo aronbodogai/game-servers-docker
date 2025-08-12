@@ -1,0 +1,15 @@
+services:
+  factorio:
+    build:
+      context: ./docker
+      dockerfile: Dockerfile
+    container_name: factorio_server
+    ports:
+      - "34197:34197/udp"
+    volumes:
+      - ./config/server-settings.json:/opt/factorio/data/server-settings.json:ro
+      - ./config/server-whitelist.json:/opt/factorio/data/server-whitelist.json:ro
+      - ./config/map-gen-settings.json:/opt/factorio/data/map-gen-settings.json:ro
+      - ./data/mods:/opt/factorio/mods
+      - ./data/saves:/opt/factorio/saves
+    restart: unless-stopped

@@ -1,0 +1,4 @@
+# Ignore local Factorio server configuration files
+server-settings.json
+server-whitelist.json
+map-gen-settings.json
